@@ -1,0 +1,905 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角网址_海角社区最新地址_海角论坛入口发布页</title>
+<meta name="description" content="海角网址官方发布页，持续更新海角社区最新可用地址与备用入口，提供海角论坛访问指引、打不开处理办法与每日线路状态通报。">
+<meta name="keywords" content="海角网址,海角社区,海角论坛,最新地址,备用入口,发布页">
+<meta name="theme-color" content="#0f2b46">
+<link rel="canonical" href="https://www.haijiaowangzhi.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "海角网址",
+  "alternateName": "海角社区官方发布页",
+  "url": "https://www.haijiaowangzhi.example/",
+  "description": "海角网址官方发布页，提供海角社区最新地址、备用入口与访问状态通报。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "海角网址",
+    "url": "https://www.haijiaowangzhi.example/"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#0f2b46;
+    --brand-2:#1c5c8a;
+    --accent:#e8722a;
+    --accent-2:#f5a623;
+    --ink:#16222c;
+    --muted:#5b6b7a;
+    --line:#dbe4ec;
+    --bg:#f2f6fa;
+    --card:#ffffff;
+    --ok:#1f8a4c;
+    --warn:#c9761b;
+    --radius:14px;
+    --shadow:0 6px 22px rgba(15,43,70,.09);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-2);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+  .wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar{
+    display:flex;align-items:center;gap:1rem;
+    padding:.7rem 0;
+  }
+  .logo{
+    display:flex;align-items:center;gap:.6rem;
+    font-weight:800;font-size:1.25rem;color:var(--brand);
+    letter-spacing:.5px;
+    text-decoration:none;
+  }
+  .logo:hover{text-decoration:none;}
+  .logo-mark{
+    width:38px;height:38px;flex:0 0 38px;border-radius:11px;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+    color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:800;
+  }
+  .logo small{display:block;font-size:.68rem;font-weight:500;color:var(--muted);letter-spacing:1px;}
+  nav.main{margin-left:auto;}
+  nav.main ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;}
+  nav.main a{
+    display:block;padding:.45rem .8rem;border-radius:999px;
+    color:var(--ink);font-size:.94rem;font-weight:500;
+  }
+  nav.main a:hover{background:#eaf1f8;color:var(--brand);text-decoration:none;}
+  nav.main a.active{background:var(--brand);color:#fff;}
+  .burger{
+    display:none;margin-left:auto;
+    background:var(--brand);color:#fff;border:0;border-radius:10px;
+    padding:.5rem .75rem;font-size:1rem;cursor:pointer;line-height:1;
+  }
+  .burger:hover{background:var(--brand-2);}
+  .statusline{
+    background:linear-gradient(90deg,var(--brand),var(--brand-2));
+    color:#dceaf7;font-size:.85rem;
+    padding:.42rem 0;
+  }
+  .statusline .wrap{display:flex;flex-wrap:wrap;gap:.3rem 1.4rem;align-items:center;}
+  .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#4ce07f;margin-right:.4rem;
+       box-shadow:0 0 0 3px rgba(76,224,127,.25);animation:pulse 2.2s infinite;}
+  @keyframes pulse{50%{box-shadow:0 0 0 7px rgba(76,224,127,0);}}
+
+  /* Hero */
+  .hero{
+    background:
+      radial-gradient(900px 380px at 12% -10%,rgba(232,114,42,.20),transparent 62%),
+      radial-gradient(760px 420px at 92% 8%,rgba(28,92,138,.35),transparent 60%),
+      linear-gradient(160deg,#0f2b46,#14375a 55%,#1c5c8a);
+    color:#e8f1f9;padding:3.4rem 0 3.6rem;
+    position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -8% -30% -8%;height:180px;
+    background:radial-gradient(closest-side,rgba(245,166,35,.28),transparent);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:2;}
+  .hero h1{font-size:clamp(1.8rem,3.4vw,2.7rem);line-height:1.35;margin:0 0 .9rem;color:#fff;}
+  .hero h1 em{font-style:normal;color:var(--accent-2);}
+  .hero p.lead{font-size:1.02rem;color:#c7dbee;margin:0 0 1.4rem;max-width:52ch;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;
+    padding:.72rem 1.3rem;border-radius:999px;font-weight:600;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+    font-family:inherit;
+  }
+  .btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,114,42,.34);}
+  .btn-primary:hover{background:#d9641d;transform:translateY(-2px);text-decoration:none;}
+  .btn-ghost{background:rgba(255,255,255,.1);color:#eaf3fb;border-color:rgba(255,255,255,.35);}
+  .btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);text-decoration:none;}
+  .hero-card{
+    background:rgba(255,255,255,.075);border:1px solid rgba(255,255,255,.2);
+    border-radius:var(--radius);padding:1.2rem 1.3rem;backdrop-filter:blur(6px);
+  }
+  .hero-card h2{font-size:1rem;margin:0 0 .7rem;color:#fff;letter-spacing:.5px;}
+  .hero-card ul{list-style:none;margin:0;padding:0;font-size:.92rem;}
+  .hero-card li{display:flex;justify-content:space-between;gap:1rem;padding:.42rem 0;border-bottom:1px dashed rgba(255,255,255,.16);color:#c9dcee;}
+  .hero-card li:last-child{border-bottom:0;}
+  .hero-card b{color:#fff;font-weight:600;}
+  .hero-date{font-size:.8rem;color:#8fb1cf;margin-top:.7rem;display:block;}
+
+  /* Sections */
+  section{padding:3.2rem 0;}
+  section.alt{background:#fff;border-block:1px solid var(--line);}
+  .sec-head{max-width:74ch;margin-bottom:1.8rem;}
+  .sec-head h2{
+    font-size:clamp(1.35rem,2.2vw,1.75rem);margin:0 0 .55rem;color:var(--brand);
+    display:flex;align-items:center;gap:.6rem;
+  }
+  .sec-head h2::before{
+    content:"";width:6px;height:1.35em;border-radius:3px;background:linear-gradient(var(--accent),var(--accent-2));flex:0 0 6px;
+  }
+  .sec-head p{margin:0;color:var(--muted);font-size:.98rem;}
+
+  /* Search & filter */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem;}
+  .searchbox{
+    display:flex;align-items:center;gap:.5rem;flex:1 1 260px;max-width:420px;
+    background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;
+    box-shadow:var(--shadow);
+  }
+  .searchbox input{border:0;outline:0;font-size:.95rem;flex:1;font-family:inherit;background:transparent;color:var(--ink);}
+  .searchbox button{
+    border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .9rem;cursor:pointer;font-size:.88rem;font-family:inherit;
+  }
+  .searchbox button:hover{background:var(--brand-2);}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--muted);
+    border-radius:999px;padding:.35rem .9rem;font-size:.86rem;cursor:pointer;font-family:inherit;transition:.18s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand);}
+  .chip.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+  .grid{display:grid;gap:1.1rem;}
+  .g3{grid-template-columns:repeat(3,1fr);}
+  .g2{grid-template-columns:repeat(2,1fr);}
+  .g4{grid-template-columns:repeat(4,1fr);}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.15rem 1.2rem;box-shadow:var(--shadow);
+    transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+    display:flex;flex-direction:column;gap:.55rem;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(15,43,70,.14);border-color:#b9d0e3;}
+  .card h3{margin:0;font-size:1.06rem;color:var(--brand);line-height:1.5;}
+  .card p{margin:0;font-size:.92rem;color:var(--muted);}
+  .tagrow{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:auto;padding-top:.4rem;}
+  .tag{font-size:.76rem;padding:.15rem .55rem;border-radius:999px;background:#eaf1f8;color:var(--brand-2);}
+  .tag.warm{background:#fdeee2;color:#b2591b;}
+  .tag.green{background:#e5f5ec;color:#1f7a48;}
+
+  /* Route cards */
+  .route{display:flex;gap:1rem;align-items:flex-start;}
+  .route .idx{
+    flex:0 0 44px;height:44px;border-radius:12px;display:grid;place-items:center;
+    font-weight:800;color:#fff;background:linear-gradient(140deg,var(--brand-2),var(--brand));
+  }
+  .route .body{flex:1;min-width:0;}
+  .route .url{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.86rem;
+    word-break:break-all;color:var(--ink);background:#f4f8fc;border:1px dashed var(--line);
+    padding:.35rem .55rem;border-radius:8px;display:block;margin:.4rem 0;
+  }
+  .route .acts{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.2rem;}
+  .mini{
+    border:1px solid var(--line);background:#fff;border-radius:8px;padding:.28rem .65rem;
+    font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit;transition:.16s;
+  }
+  .mini:hover{border-color:var(--accent);color:var(--accent);}
+  .mini.liked{border-color:var(--accent);color:var(--accent);background:#fdf2e9;font-weight:600;}
+  .mini.saved{border-color:var(--brand-2);color:var(--brand-2);background:#eaf1f8;font-weight:600;}
+
+  /* News list */
+  .newslist{list-style:none;margin:0;padding:0;}
+  .newslist li{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:.95rem 1.1rem;margin-bottom:.75rem;display:flex;gap:1rem;align-items:flex-start;
+    transition:.18s;box-shadow:var(--shadow);
+  }
+  .newslist li:hover{border-color:#b9d0e3;transform:translateX(3px);}
+  .newslist time{flex:0 0 auto;font-size:.8rem;color:var(--accent);font-weight:700;background:#fdf2e9;padding:.18rem .5rem;border-radius:6px;}
+  .newslist h3{margin:0 0 .2rem;font-size:1rem;color:var(--brand);}
+  .newslist p{margin:0;font-size:.9rem;color:var(--muted);}
+
+  /* FAQ */
+  .faq{display:grid;gap:.6rem;}
+  details.qa{
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:.1rem .95rem;box-shadow:var(--shadow);
+  }
+  details.qa summary{
+    cursor:pointer;list-style:none;padding:.75rem 0;font-weight:600;color:var(--brand);
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+  }
+  details.qa summary::-webkit-details-marker{display:none;}
+  details.qa summary::after{
+    content:"+";font-size:1.15rem;color:var(--accent);font-weight:700;transition:transform .2s;
+  }
+  details.qa[open] summary::after{transform:rotate(45deg);}
+  details.qa p{margin:0 0 .9rem;font-size:.93rem;color:var(--muted);}
+
+  /* Steps */
+  .steps{counter-reset:s;display:grid;gap:1rem;}
+  .step{
+    background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+    border-radius:12px;padding:.95rem 1.1rem;box-shadow:var(--shadow);
+  }
+  .step h3{margin:0 0 .3rem;font-size:1rem;color:var(--brand);}
+  .step p{margin:0;font-size:.92rem;color:var(--muted);}
+
+  /* Figures */
+  .figures{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow);}
+  .figures img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+  .figures figcaption{padding:.7rem .95rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);}
+
+  /* CTA band */
+  .cta{
+    background:linear-gradient(135deg,#14375a,#0f2b46);
+    color:#e8f1f9;border-radius:18px;padding:2rem 1.6rem;text-align:center;
+    box-shadow:0 18px 40px rgba(15,43,70,.2);
+  }
+  .cta h2{color:#fff;margin:0 0 .6rem;font-size:clamp(1.25rem,2.1vw,1.6rem);}
+  .cta p{max-width:60ch;margin:.9rem auto 1.2rem;color:#bdd4e8;font-size:.95rem;}
+
+  /* Footer */
+  footer.site{background:#0d2337;color:#a9c0d5;padding:2.6rem 0 1.4rem;margin-top:.5rem;}
+  footer.site h3{color:#fff;font-size:.98rem;margin:0 0 .7rem;letter-spacing:.5px;}
+  footer.site ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+  footer.site li{padding:.22rem 0;}
+  footer.site a{color:#a9c0d5;}
+  footer.site a:hover{color:var(--accent-2);}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+    display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;font-size:.83rem;color:#7d99b3;
+  }
+
+  /* Floating */
+  #toTop{
+    position:fixed;right:min(4vw,26px);bottom:var(--btm,24px);z-index:70;
+    width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 22px rgba(15,43,70,.3);
+    opacity:0;pointer-events:none;transition:.25s;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--accent);}
+  .toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+    background:var(--brand);color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+    font-size:.9rem;box-shadow:0 10px 26px rgba(15,43,70,.32);
+    opacity:0;pointer-events:none;transition:.28s;z-index:99;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .empty{
+    text-align:center;color:var(--muted);font-size:.95rem;padding:2rem 1rem;
+    border:1px dashed var(--line);border-radius:var(--radius);background:#fff;grid-column:1/-1;
+  }
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+    .g4{grid-template-columns:repeat(2,1fr);}
+    .g3{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .burger{display:block;}
+    nav.main{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 14px 26px rgba(15,43,70,.14);
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;padding:.5rem .8rem 1rem;gap:.15rem;}
+    nav.main a{padding:.6rem .8rem;border-radius:10px;}
+    section{padding:2.4rem 0;}
+    .g2,.g3,.g4{grid-template-columns:1fr;}
+    .hero{padding:2.4rem 0 2.6rem;}
+    .foot-grid{grid-template-columns:1fr;gap:1.2rem;}
+    .newslist li{flex-direction:column;gap:.5rem;}
+    .statusline .wrap{font-size:.8rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap topbar">
+    <a class="logo" href="#top" aria-label="海角网址首页">
+      <span class="logo-mark" aria-hidden="true">海</span>
+      <span>海角网址<small>HAIJIAO PORTAL</small></span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav">☰ 菜单</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#routes">线路地址</a></li>
+        <li><a href="#daily">状态通报</a></li>
+        <li><a href="#guide">访问指南</a></li>
+        <li><a href="#news">社区资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="statusline">
+    <div class="wrap">
+      <span><i class="dot" aria-hidden="true"></i>全部线路运行正常</span>
+      <span>最近核验：2026-12-03 09:20</span>
+      <span>当前主线路延迟：约 42 ms</span>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>海角网址官方发布页：<em>海角社区</em>最新地址与备用入口一站掌握</h1>
+        <p class="lead">当常用入口临时打不开时，这里是最稳妥的第一落点。本页每日核验并同步海角网址的主线路、备用线路与应急镜像，附带访问状态、打不开的排查方法与社区资讯更新，帮助你在任何网络环境下尽快回到海角社区。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#routes">查看最新地址</a>
+          <a class="btn btn-ghost" href="#guide">打不开怎么办</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日线路快照">
+        <h2>今日线路快照</h2>
+        <ul>
+          <li><span>主线路 / 海角网址</span><b>正常 · 42ms</b></li>
+          <li><span>备用线路 A</span><b>正常 · 67ms</b></li>
+          <li><span>备用线路 B</span><b>正常 · 88ms</b></li>
+          <li><span>应急镜像</span><b>正常 · 104ms</b></li>
+          <li><span>移动网络直连</span><b>正常 · 59ms</b></li>
+        </ul>
+        <span class="hero-date">数据源：海角网址发布页自动巡检 · 每 30 分钟刷新一次</span>
+      </aside>
+    </div>
+  </section>
+
+  <section id="routes">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>海角网址线路地址总览</h2>
+        <p>下列地址由发布页统一维护，按稳定性与响应速度排序。建议先尝试主线路，若出现长时间白屏或提示无法访问，再依次切换备用线路。页面支持关键词筛选与收藏，方便你把常用入口留在手边。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="searchbox">
+          <input type="search" id="routeSearch" placeholder="搜索线路、地区或用途，例如：备用、镜像、移动" aria-label="搜索线路地址">
+          <button type="button" id="routeSearchBtn">筛选</button>
+        </div>
+        <div class="chips" role="group" aria-label="线路标签筛选">
+          <button class="chip on" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="主线路" type="button">主线路</button>
+          <button class="chip" data-filter="备用" type="button">备用线路</button>
+          <button class="chip" data-filter="镜像" type="button">应急镜像</button>
+          <button class="chip" data-filter="移动" type="button">移动网络</button>
+        </div>
+      </div>
+
+      <div class="grid g2" id="routeGrid">
+        <article class="card" data-tags="主线路 推荐">
+          <div class="route">
+            <span class="idx">01</span>
+            <div class="body">
+              <h3>海角网址主线路（推荐首选）</h3>
+              <p>默认入口，收录海角社区全部公开版块，线路直连、低延迟，适合日常访问。</p>
+              <code class="url">https://www.haijiaowangzhi.example/main</code>
+              <div class="acts">
+                <button class="mini" type="button" data-copy="https://www.haijiaowangzhi.example/main">复制地址</button>
+                <button class="mini" type="button" data-like>有用 <span>128</span></button>
+                <button class="mini" type="button" data-save>☆ 收藏</button>
+              </div>
+              <span class="tag green">运行正常 · 42ms</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="备用 稳定">
+          <div class="route">
+            <span class="idx">02</span>
+            <div class="body">
+              <h3>备用线路 A（主线路波动时切换）</h3>
+              <p>与主线路内容同步，专用于主线路响应变慢或阶段性拥塞时的平滑切换。</p>
+              <code class="url">https://b.haijiaowangzhi.example/entry</code>
+              <div class="acts">
+                <button class="mini" type="button" data-copy="https://b.haijiaowangzhi.example/entry">复制地址</button>
+                <button class="mini" type="button" data-like>有用 <span>96</span></button>
+                <button class="mini" type="button" data-save>☆ 收藏</button>
+              </div>
+              <span class="tag green">运行正常 · 67ms</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="备用 镜像">
+          <div class="route">
+            <span class="idx">03</span>
+            <div class="body">
+              <h3>备用线路 B（跨网优选）</h3>
+              <p>走异网节点，跨运营商访问时路由更短，适合宽带与 Wi-Fi 混合环境。</p>
+              <code class="url">https://c.haijiaowangzhi.example/entry</code>
+              <div class="acts">
+                <button class="mini" type="button" data-copy="https://c.haijiaowangzhi.example/entry">复制地址</button>
+                <button class="mini" type="button" data-like>有用 <span>74</span></button>
+                <button class="mini" type="button" data-save>☆ 收藏</button>
+              </div>
+              <span class="tag green">运行正常 · 88ms</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="镜像 应急">
+          <div class="route">
+            <span class="idx">04</span>
+            <div class="body">
+              <h3>应急镜像入口</h3>
+              <p>仅在其它线路全部不可用时使用，功能完整，但请求量较大时打开速度略慢。</p>
+              <code class="url">https://mirror.haijiaowangzhi.example/portal</code>
+              <div class="acts">
+                <button class="mini" type="button" data-copy="https://mirror.haijiaowangzhi.example/portal">复制地址</button>
+                <button class="mini" type="button" data-like>有用 <span>61</span></button>
+                <button class="mini" type="button" data-save>☆ 收藏</button>
+              </div>
+              <span class="tag warm">运行正常 · 104ms</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="移动 备用">
+          <div class="route">
+            <span class="idx">05</span>
+            <div class="body">
+              <h3>移动网络专线</h3>
+              <p>针对手机蜂窝网络优化，弱网环境下首屏加载更稳，适合外出途中使用。</p>
+              <code class="url">https://m.haijiaowangzhi.example/entry</code>
+              <div class="acts">
+                <button class="mini" type="button" data-copy="https://m.haijiaowangzhi.example/entry">复制地址</button>
+                <button class="mini" type="button" data-like>有用 <span>53</span></button>
+                <button class="mini" type="button" data-save>☆ 收藏</button>
+              </div>
+              <span class="tag green">运行正常 · 59ms</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="备用 应急 镜像">
+          <div class="route">
+            <span class="idx">06</span>
+            <div class="body">
+              <h3>发布页长期观察入口</h3>
+              <p>只展示地址与状态通报，不承载全部内容，用于快速确认当前海角网址是否可用。</p>
+              <code class="url">https://watch.haijiaowangzhi.example</code>
+              <div class="acts">
+                <button class="mini" type="button" data-copy="https://watch.haijiaowangzhi.example">复制地址</button>
+                <button class="mini" type="button" data-like>有用 <span>88</span></button>
+                <button class="mini" type="button" data-save>☆ 收藏</button>
+              </div>
+              <span class="tag green">运行正常 · 71ms</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="routeEmpty" hidden>没有匹配的线路，请更换关键词，例如“备用”“镜像”“移动”。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="daily">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>访问状态通报与线路巡检记录</h2>
+        <p>发布页对每条海角网址线路做定时探测，连续三次无法连通的线路会被自动下线并在通报中标记。以下为近期记录，供你在选择入口前快速判断。</p>
+      </div>
+      <ul class="newslist">
+        <li>
+          <time datetime="2026-12-03">12-03</time>
+          <div>
+            <h3>主线路已完成节点扩容，晚高峰延迟回落至 40ms 区间</h3>
+            <p>海角网址主线路在 12 月 3 日完成一轮节点调整，20:00 至 23:00 时段平均响应较上周下降约三成，页面连贯性明显改善，可作为首选入口。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-12-02">12-02</time>
+          <div>
+            <h3>备用线路 B 恢复连通，跨网访问速度较此前提升</h3>
+            <p>前一日的短暂不可用已处理完毕，备用线路 B 重新纳入推荐列表。宽带用户在遇到主线路加载卡顿时，可优先切换至该入口。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-12-01">12-01</time>
+          <div>
+            <h3>移动网络专线新增夜间路由，蜂窝环境稳定度上升</h3>
+            <p>针对夜间访问集中时段，移动专线追加了路由冗余。实测在地铁与商场等信号波动场景下，首屏打开时间更稳定，断连次数减少。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-11-30">11-30</time>
+          <div>
+            <h3>发布页新增线路标签筛选，便于快速定位可用入口</h3>
+            <p>本页现已支持按“主线路、备用、镜像、移动”分类查看，并可用关键词二次搜索，海角网址查询路径更直观，减少反复试错。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-11-28">11-28</time>
+          <div>
+            <h3>应急镜像入口完成证书更新，访问提示恢复正常</h3>
+            <p>此前部分浏览器出现的访问提示已消除，应急镜像在日常场景中不必使用，仅在主备线路同时异常时作为兜底。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>海角社区访问指南：打不开时的四步排查</h2>
+        <p>绝大多数访问失败并非线路失效，而是本地网络、缓存或输入方式导致。按下面顺序排查，通常一两分钟即可恢复。</p>
+      </div>
+      <div class="grid g2">
+        <div class="steps">
+          <div class="step">
+            <h3>第一步：确认地址输入完整</h3>
+            <p>复制本页提供的地址后再粘贴到地址栏，避免手动输入时漏掉字母或误用旧地址。旧地址往往已经停止解析，表现为长时间转圈或直接报错。</p>
+          </div>
+          <div class="step">
+            <h3>第二步：清除缓存与 Cookie</h3>
+            <p>浏览器残留的旧缓存会把你带回失效页面。清理本站点缓存后重新加载，或换用无痕窗口验证，是判断线路问题的高效方式。</p>
+          </div>
+          <div class="step">
+            <h3>第三步：切换网络与线路</h3>
+            <p>宽带访问受阻时改用蜂窝网络，或从主线路切换到备用线路 A、备用线路 B。不同运营商的路由策略差异较大，切换后通常即可连通。</p>
+          </div>
+          <div class="step">
+            <h3>第四步：核对当前通报</h3>
+            <p>若多条线路同时异常，先查看上方状态通报确认是否为整体维护，再决定是否等待恢复，避免反复刷新加深拥塞。</p>
+          </div>
+        </div>
+        <div>
+          <figure class="figures">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=70" alt="桌面上的笔记本电脑与手机，用于演示海角网址的访问与线路切换" loading="lazy" width="1200" height="750">
+            <figcaption>图：使用桌面浏览器与手机分别测试海角网址入口，能快速判断是否存在本地网络差异。</figcaption>
+          </figure>
+          <figure class="figures" style="margin-top:1rem;">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=70" alt="多人在讨论网络访问方案与线路选择，对应海角社区访问指引场景" loading="lazy" width="1200" height="750">
+            <figcaption>图：多人环境中统一使用同一条线路，更容易发现共性故障并及时切换到备用入口。</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>海角论坛与社区资讯观察</h2>
+        <p>围绕海角网址的使用场景，整理线路说明、访问习惯与社区动态，帮助你更顺畅地了解入口变化。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>发布页为何是首选落点</h3>
+          <p>当论坛主域名的解析发生变化时，发布页通常保持独立维护，是确认海角网址最新地址最省时的途径，也避免在搜索中误入仿冒页面。</p>
+          <div class="tagrow"><span class="tag">入口指引</span><span class="tag warm">更新频繁</span></div>
+        </article>
+        <article class="card">
+          <h3>备用线路的适用场景</h3>
+          <p>备用并不等于降级。备用线路多承载同等内容，只是在节点分布上不同，因此在主线路拥塞时反而表现更好，适合作为常驻备选。</p>
+          <div class="tagrow"><span class="tag">线路选择</span><span class="tag green">稳定</span></div>
+        </article>
+        <article class="card">
+          <h3>手机端访问的注意事项</h3>
+          <p>移动网络专线针对蜂窝链路做了优化，外出时优先使用。同时建议把常用入口加入浏览器书签，避免每次重新查找地址。</p>
+          <div class="tagrow"><span class="tag">移动端</span><span class="tag">书签</span></div>
+        </article>
+        <article class="card">
+          <h3>旧地址为什么会失效</h3>
+          <p>域名解析策略调整、节点轮换与安全策略升级都会导致旧地址不再可用。发布页会保留一部分可验证的历史信息，便于判断是否为正常下线。</p>
+          <div class="tagrow"><span class="tag">域名解析</span><span class="tag warm">历史记录</span></div>
+        </article>
+        <article class="card">
+          <h3>如何判断是本地问题</h3>
+          <p>同一网络下其他站点正常，而海角网址入口反复失败，优先考虑缓存与运营商路由；多条线路在同网络全部异常，则更可能是整体维护。</p>
+          <div class="tagrow"><span class="tag">故障排查</span><span class="tag">对比测试</span></div>
+        </article>
+        <article class="card">
+          <h3>安全访问的基本习惯</h3>
+          <p>只从发布页获取地址，不轻信陌生渠道转发；不向任何页面提供账号密码以外的信息；发现异常及时核对通报，避免误判。</p>
+          <div class="tagrow"><span class="tag green">安全提醒</span><span class="tag">核验</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题解答</h2>
+        <p>整理了访问海角网址过程中最常见的疑问，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details class="qa" open>
+          <summary>海角网址当前应该使用哪个地址？</summary>
+          <p>优先使用“海角网址主线路”。若加载缓慢或提示无法访问，再依次切换备用线路 A、备用线路 B。多条同时异常时，说明正处于维护窗口，请等待发布页更新通报。</p>
+        </details>
+        <details class="qa">
+          <summary>为什么同一地址换一台设备就能打开？</summary>
+          <p>常见原因是浏览器缓存、DNS 缓存或运营商路由差异。清理缓存、切换网络或使用无痕窗口重新访问，通常即可恢复正常。</p>
+        </details>
+        <details class="qa">
+          <summary>备用线路与应急镜像有什么区别？</summary>
+          <p>备用线路与主线路内容同步、定位等同，只是节点不同，可长期使用；应急镜像属于兜底方案，仅在其它入口全部不可用时启用，速度不做保证。</p>
+        </details>
+        <details class="qa">
+          <summary>地址会不会长期不变？</summary>
+          <p>主线路力求长期稳定，但不排除因网络环境变化而调整。建议将本发布页加入书签，每次访问前先确认一次当前推荐入口。</p>
+        </details>
+        <details class="qa">
+          <summary>手机端访问有什么建议？</summary>
+          <p>蜂窝网络优先选择移动专线入口，Wi-Fi 环境选择主线路或备用线路 A。同时把本页收藏到主屏，遇到异常时可第一时间回到这里核对状态。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="about">
+    <div class="wrap">
+      <div class="cta">
+        <h2>把海角网址发布页设为常用入口</h2>
+        <p>线路状态每日核验，入口调整即时同步。建议先收藏本页，再选择上方的推荐线路进入海角社区，遇到问题时无需四处查找。</p>
+        <div class="hero-actions" style="justify-content:center;">
+          <a class="btn btn-primary" href="#routes">立即查看线路</a>
+          <button class="btn btn-ghost" type="button" id="shareBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>海角网址</h3>
+        <p style="font-size:.9rem;margin:0;color:#8ea9c2;">海角网址官方发布页，持续维护海角社区最新地址与备用入口，提供线路状态通报、访问排查指引与社区资讯观察，帮助用户稳定访问。</p>
+      </div>
+      <div>
+        <h3>快捷导航</h3>
+        <ul>
+          <li><a href="#routes">线路地址总览</a></li>
+          <li><a href="#daily">状态通报</a></li>
+          <li><a href="#guide">访问指南</a></li>
+          <li><a href="#news">社区资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>常用入口</h3>
+        <ul>
+          <li><a href="#routes">海角网址主线路</a></li>
+          <li><a href="#routes">备用线路 A / B</a></li>
+          <li><a href="#routes">应急镜像入口</a></li>
+          <li><a href="#routes">移动网络专线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">打不开怎么办</a></li>
+          <li><a href="#daily">线路巡检记录</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 海角网址 · 本站为发布页，仅用于地址公示与状态通报</span>
+      <span>最近更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰ 菜单';
+      nav.querySelectorAll('a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 复制地址 / 复制链接 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(okMsg);
+      }).catch(function(){ fallbackCopy(text, okMsg); });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast(okMsg); }
+    catch(e){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    copyText(window.location.href, '本页链接已复制，可分享给朋友');
+  });
+
+  /* 线路卡片：复制 / 点赞 / 收藏 */
+  var routeGrid = document.getElementById('routeGrid');
+  routeGrid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+
+    if(btn.hasAttribute('data-copy')){
+      copyText(btn.getAttribute('data-copy'), '线路地址已复制到剪贴板');
+      return;
+    }
+
+    if(btn.hasAttribute('data-like')){
+      var span = btn.querySelector('span');
+      var num = parseInt(span.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = num - 1;
+        showToast('已取消标记');
+      } else {
+        btn.classList.add('liked');
+        span.textContent = num + 1;
+        showToast('感谢反馈，该线路有用度 +1');
+      }
+      return;
+    }
+
+    if(btn.hasAttribute('data-save')){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏该入口');
+      }
+    }
+  });
+
+  /* 线路筛选：标签 + 关键词 */
+  var chips = document.querySelectorAll('.chip');
+  var searchInput = document.getElementById('routeSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#routeGrid .card'));
+  var empty = document.getElementById('routeEmpty');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.innerText.toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) > -1;
+      var matchKw = (!kw) || text.indexOf(kw) > -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('routeSearchBtn').addEventListener('click', function(){
+    applyFilter();
+    var visible = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+    showToast('共筛选出 ' + visible + ' 条线路');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮随滚动变化 */
+  var sections = ['top','routes','daily','guide','news','faq'];
+  var navLinks = {};
+  sections.forEach(function(id){
+    var link = document.querySelector('nav.main a[href="#' + id + '"]');
+    if(link) navLinks[id] = link;
+  });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          Object.keys(navLinks).forEach(function(k){ navLinks[k].classList.remove('active'); });
+          if(navLinks[en.target.id]) navLinks[en.target.id].classList.add('active');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
